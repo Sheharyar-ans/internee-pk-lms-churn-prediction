@@ -1,0 +1,4 @@
+model,cv_roc_auc_mean,cv_roc_auc_std,test_roc_auc,test_pr_auc,f1_score,precision,recall,accuracy,brier_score,optimal_threshold
+Logistic Regression,0.9652,0.0148,0.9682,0.9593,0.8852,0.9101,0.8617,0.9125,0.0732,0.693
+Random Forest,0.9588,0.0215,0.9641,0.9542,0.8808,0.8586,0.9043,0.9042,0.078,0.52
+Gradient Boosting,0.9544,0.0202,0.9632,0.9534,0.8832,0.8447,0.9255,0.9042,0.0746,0.389

@@ -1,0 +1,5 @@
+risk_tier,learners,share_of_users_pct,avg_churn_prob_pct,actual_churn_rate_pct,avg_login_per_week,avg_completion_pct
+Critical,392,32.7,93.0,98.0,2.11,35.3
+High,74,6.2,64.3,71.6,3.55,53.6
+Medium,89,7.4,45.2,30.3,3.78,56.3
+Low,645,53.8,7.3,0.9,5.3,75.2

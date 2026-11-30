@@ -1,0 +1,8 @@
+primary_risk_driver,recommended_support_action,at_risk_learners,avg_churn_prob_pct,actual_churners_captured
+Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing,345,84.9,305
+Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task,82,70.7,54
+Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours,47,78.0,37
+Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours,42,78.3,35
+Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic,25,87.0,22
+Drop in 14-Day Login Momentum,Send personalized progress milestone nudge + weekly study schedule reminder,13,75.0,10
+General Engagement Slowdown,Send tailored mentor check-in message with upcoming milestone checklist,1,64.7,1

@@ -1,0 +1,467 @@
+user_id,internship_track,cohort_type,risk_tier,churn_probability,days_since_last_login,login_freq_per_week,course_completion_pct,assignments_missed,primary_risk_driver,recommended_support_action
+LMS-0571,Full-Stack Web (MERN),Self-Paced,Critical,1.0,27,0.2,23.6,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0633,Data Science & Analytics,Self-Paced,Critical,1.0,27,0.2,10.5,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0827,AI & Machine Learning,University-Partner,Critical,1.0,24,1.18,11.7,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0550,Full-Stack Web (MERN),Self-Paced,Critical,1.0,23,0.66,20.0,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0333,Backend Python,Self-Paced,Critical,1.0,30,0.2,3.0,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0090,AI & Machine Learning,Self-Paced,Critical,1.0,21,0.89,40.3,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1032,Backend Python,Self-Paced,Critical,1.0,25,0.2,3.0,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1035,Full-Stack Web (MERN),Self-Paced,Critical,1.0,27,1.2,9.8,3,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0483,AI & Machine Learning,Self-Paced,Critical,1.0,24,0.58,12.1,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0931,Full-Stack Web (MERN),Mentor-Led,Critical,1.0,22,1.09,20.8,9,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0536,Data Science & Analytics,Self-Paced,Critical,1.0,30,0.69,3.0,9,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0413,Data Science & Analytics,Self-Paced,Critical,1.0,29,0.2,3.0,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0004,Backend Python,Self-Paced,Critical,0.9998,25,0.2,23.9,5,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0604,Backend Python,Self-Paced,Critical,0.9998,26,0.2,3.0,9,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0304,AI & Machine Learning,Self-Paced,Critical,0.9998,28,0.2,17.9,10,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0301,Flutter Mobile,Self-Paced,Critical,0.9997,27,1.08,15.6,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0488,Full-Stack Web (MERN),Self-Paced,Critical,0.9997,25,1.5,9.1,3,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0992,Flutter Mobile,Self-Paced,Critical,0.9997,23,1.11,22.9,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0718,Data Science & Analytics,Self-Paced,Critical,0.9997,26,0.58,16.4,3,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0661,Full-Stack Web (MERN),Self-Paced,Critical,0.9996,28,0.65,3.0,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0723,Data Science & Analytics,Self-Paced,Critical,0.9996,22,0.4,29.5,3,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0171,Full-Stack Web (MERN),Mentor-Led,Critical,0.9996,28,1.09,23.8,9,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1128,Backend Python,Mentor-Led,Critical,0.9995,24,0.93,3.6,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0275,Backend Python,Self-Paced,Critical,0.9995,21,0.83,4.3,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0276,Full-Stack Web (MERN),Self-Paced,Critical,0.9994,26,0.62,6.9,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0019,Flutter Mobile,Self-Paced,Critical,0.9994,26,0.43,9.5,10,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0955,UI/UX Design,Self-Paced,Critical,0.9993,32,0.2,18.8,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0706,AI & Machine Learning,Self-Paced,Critical,0.9993,26,1.16,3.0,10,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0057,AI & Machine Learning,Self-Paced,Critical,0.9993,28,0.2,30.0,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1157,Data Science & Analytics,Self-Paced,Critical,0.9993,29,0.92,14.4,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1000,Full-Stack Web (MERN),Self-Paced,Critical,0.9992,20,0.91,19.8,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0545,Data Science & Analytics,Self-Paced,Critical,0.9991,23,0.71,5.3,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1075,Flutter Mobile,University-Partner,Critical,0.9991,26,0.88,25.8,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0277,Full-Stack Web (MERN),Self-Paced,Critical,0.999,26,0.54,18.0,3,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0008,Flutter Mobile,Self-Paced,Critical,0.999,27,1.52,22.0,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0623,UI/UX Design,Self-Paced,Critical,0.9988,25,1.97,19.7,3,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0893,Full-Stack Web (MERN),Self-Paced,Critical,0.9988,25,0.48,19.8,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1073,AI & Machine Learning,Self-Paced,Critical,0.9988,25,2.36,25.3,10,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0210,AI & Machine Learning,Self-Paced,Critical,0.9988,26,1.68,9.0,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0632,Flutter Mobile,University-Partner,Critical,0.9987,23,1.6,16.4,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0158,Backend Python,Self-Paced,Critical,0.9987,28,0.2,11.6,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0588,Full-Stack Web (MERN),Self-Paced,Critical,0.9987,21,2.22,25.9,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1093,Full-Stack Web (MERN),Self-Paced,Critical,0.9987,23,1.22,11.2,3,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-1186,Flutter Mobile,Self-Paced,Critical,0.9985,21,1.55,39.0,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0409,Data Science & Analytics,Self-Paced,Critical,0.9985,27,0.2,3.0,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0151,Flutter Mobile,University-Partner,Critical,0.9985,21,1.01,17.9,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1027,UI/UX Design,Self-Paced,Critical,0.9983,28,1.19,27.4,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0179,UI/UX Design,Self-Paced,Critical,0.9981,29,0.2,20.5,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0812,Data Science & Analytics,Mentor-Led,Critical,0.9981,19,1.14,33.8,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0714,UI/UX Design,Self-Paced,Critical,0.9981,26,0.2,19.7,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0166,Full-Stack Web (MERN),Self-Paced,Critical,0.998,31,1.94,14.1,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0986,UI/UX Design,Mentor-Led,Critical,0.9979,30,2.25,5.7,3,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-1071,UI/UX Design,Self-Paced,Critical,0.9979,28,0.2,3.0,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0890,Backend Python,Self-Paced,Critical,0.9978,23,2.33,15.8,4,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-1002,AI & Machine Learning,University-Partner,Critical,0.9978,20,1.7,38.8,10,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1069,Data Science & Analytics,Self-Paced,Critical,0.9978,28,0.59,6.2,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0128,Data Science & Analytics,Self-Paced,Critical,0.9977,21,0.61,36.9,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0983,Flutter Mobile,University-Partner,Critical,0.9975,25,0.86,21.6,4,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0608,Data Science & Analytics,Self-Paced,Critical,0.9975,22,0.2,14.8,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0040,Backend Python,Mentor-Led,Critical,0.9975,25,0.2,6.2,2,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0802,Full-Stack Web (MERN),Self-Paced,Critical,0.9974,20,1.59,34.8,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0453,Backend Python,Mentor-Led,Critical,0.9972,22,1.82,33.1,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1166,Flutter Mobile,Self-Paced,Critical,0.9971,27,2.19,9.3,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0096,Backend Python,Mentor-Led,Critical,0.9969,22,1.19,21.5,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0298,Flutter Mobile,Self-Paced,Critical,0.9969,17,0.52,48.8,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0339,Data Science & Analytics,University-Partner,Critical,0.9968,23,2.04,35.8,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0625,UI/UX Design,Self-Paced,Critical,0.9968,28,0.8,27.0,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0795,Data Science & Analytics,Self-Paced,Critical,0.9967,18,1.19,31.1,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0396,AI & Machine Learning,Self-Paced,Critical,0.9967,25,0.71,29.1,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0216,Backend Python,University-Partner,Critical,0.9967,23,0.43,17.0,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0810,UI/UX Design,Self-Paced,Critical,0.9967,25,1.25,19.6,10,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0246,Flutter Mobile,Self-Paced,Critical,0.9967,28,0.73,13.7,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0872,Data Science & Analytics,Self-Paced,Critical,0.9966,33,0.2,3.0,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0121,AI & Machine Learning,Self-Paced,Critical,0.9966,24,1.64,36.1,9,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0576,AI & Machine Learning,Self-Paced,Critical,0.9965,27,0.97,46.5,9,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0369,Full-Stack Web (MERN),Self-Paced,Critical,0.9964,34,0.73,3.0,2,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0665,Full-Stack Web (MERN),Self-Paced,Critical,0.9962,29,0.2,23.4,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0943,Data Science & Analytics,Self-Paced,Critical,0.9961,23,2.07,25.0,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1030,Full-Stack Web (MERN),Self-Paced,Critical,0.9961,20,0.98,22.4,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1048,Flutter Mobile,Self-Paced,Critical,0.9961,24,1.64,33.6,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1072,Backend Python,Self-Paced,Critical,0.996,22,0.57,45.4,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0258,Data Science & Analytics,Self-Paced,Critical,0.9959,25,2.32,48.6,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0728,Data Science & Analytics,Self-Paced,Critical,0.9958,29,0.39,3.0,2,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0431,UI/UX Design,Self-Paced,Critical,0.9958,26,0.69,19.9,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0427,Full-Stack Web (MERN),Mentor-Led,Critical,0.9958,21,2.22,46.8,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0325,Flutter Mobile,Self-Paced,Critical,0.9957,23,1.8,25.2,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0519,Data Science & Analytics,Self-Paced,Critical,0.9954,26,2.68,18.4,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0591,UI/UX Design,Self-Paced,Critical,0.9954,17,2.09,35.2,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0523,Data Science & Analytics,Self-Paced,Critical,0.9953,21,2.41,39.8,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1131,UI/UX Design,Self-Paced,Critical,0.9952,23,2.4,12.0,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0999,UI/UX Design,Mentor-Led,Critical,0.9952,24,0.86,12.7,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0308,Backend Python,Self-Paced,Critical,0.9952,25,2.35,28.8,3,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-1064,Backend Python,Mentor-Led,Critical,0.9951,26,1.63,48.2,9,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0438,AI & Machine Learning,University-Partner,Critical,0.995,25,1.05,20.3,2,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-1154,Data Science & Analytics,Self-Paced,Critical,0.9949,27,1.64,28.8,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0957,Flutter Mobile,Mentor-Led,Critical,0.9947,18,2.23,26.7,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0741,Data Science & Analytics,Mentor-Led,Critical,0.9945,21,2.24,38.1,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1008,Full-Stack Web (MERN),Self-Paced,Critical,0.9944,25,2.09,26.0,2,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0265,UI/UX Design,Self-Paced,Critical,0.9941,20,1.7,42.0,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0296,UI/UX Design,Self-Paced,Critical,0.9941,21,0.2,28.4,3,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0595,Data Science & Analytics,University-Partner,Critical,0.994,21,2.1,36.2,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0878,Full-Stack Web (MERN),Mentor-Led,Critical,0.994,20,1.84,20.5,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0532,Backend Python,Mentor-Led,Critical,0.9939,20,1.38,49.6,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0356,AI & Machine Learning,Self-Paced,Critical,0.9938,19,1.27,39.4,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1107,Data Science & Analytics,Self-Paced,Critical,0.9937,23,1.63,19.1,2,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0543,Flutter Mobile,Mentor-Led,Critical,0.9936,18,0.2,41.7,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0516,Data Science & Analytics,Self-Paced,Critical,0.9934,20,0.72,19.0,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0038,AI & Machine Learning,Self-Paced,Critical,0.9932,24,2.25,34.3,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0477,Full-Stack Web (MERN),Self-Paced,Critical,0.993,23,1.47,15.4,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0266,Data Science & Analytics,Self-Paced,Critical,0.9929,18,1.07,45.9,9,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0889,Data Science & Analytics,Self-Paced,Critical,0.9924,34,0.49,5.6,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0398,Full-Stack Web (MERN),Mentor-Led,Critical,0.992,20,1.29,46.7,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0666,Backend Python,University-Partner,Critical,0.9917,18,1.85,48.6,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1136,Full-Stack Web (MERN),Self-Paced,Critical,0.9917,22,0.2,23.7,2,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-1061,UI/UX Design,Self-Paced,Critical,0.9913,23,0.27,3.0,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1197,Full-Stack Web (MERN),Mentor-Led,Critical,0.9903,19,0.61,36.1,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0910,Full-Stack Web (MERN),Mentor-Led,Critical,0.9902,19,1.86,40.9,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0511,Data Science & Analytics,University-Partner,Critical,0.9898,20,0.63,25.0,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0646,Flutter Mobile,Self-Paced,Critical,0.9898,21,1.9,52.7,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0338,Backend Python,Self-Paced,Critical,0.9897,20,2.46,31.8,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1108,Full-Stack Web (MERN),Self-Paced,Critical,0.9896,18,2.92,51.6,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1103,Flutter Mobile,Self-Paced,Critical,0.9896,22,0.2,33.2,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0935,Flutter Mobile,Self-Paced,Critical,0.9894,23,2.4,20.2,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1081,Full-Stack Web (MERN),Self-Paced,Critical,0.9887,23,1.64,14.6,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0102,Backend Python,Self-Paced,Critical,0.9882,18,1.75,32.1,3,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-1036,Backend Python,University-Partner,Critical,0.9878,27,0.2,11.3,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0113,Full-Stack Web (MERN),Self-Paced,Critical,0.9877,23,3.07,23.4,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0444,Data Science & Analytics,Mentor-Led,Critical,0.9877,18,0.95,48.5,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0124,Full-Stack Web (MERN),University-Partner,Critical,0.9875,19,2.98,35.1,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0970,Data Science & Analytics,Self-Paced,Critical,0.9865,20,1.31,34.6,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0839,Full-Stack Web (MERN),Self-Paced,Critical,0.9863,17,2.57,24.7,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0630,Flutter Mobile,Self-Paced,Critical,0.9862,19,1.72,24.1,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0609,Backend Python,Mentor-Led,Critical,0.9858,18,1.65,31.1,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0176,Data Science & Analytics,Mentor-Led,Critical,0.9849,20,2.04,21.2,3,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0697,Flutter Mobile,Self-Paced,Critical,0.9848,21,0.52,26.5,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0976,Backend Python,Self-Paced,Critical,0.9843,22,1.58,14.8,2,Drop in 14-Day Login Momentum,Send personalized progress milestone nudge + weekly study schedule reminder
+LMS-0787,Flutter Mobile,Mentor-Led,Critical,0.9835,22,2.19,42.7,3,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0605,UI/UX Design,Self-Paced,Critical,0.9819,21,1.48,29.1,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0117,Flutter Mobile,Self-Paced,Critical,0.9817,22,2.18,11.2,1,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0660,Full-Stack Web (MERN),Mentor-Led,Critical,0.9814,20,0.6,31.3,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0620,Data Science & Analytics,Self-Paced,Critical,0.9814,19,1.76,17.8,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0546,AI & Machine Learning,Self-Paced,Critical,0.981,23,0.85,10.9,1,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-1016,Data Science & Analytics,Mentor-Led,Critical,0.9809,28,0.36,32.0,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0310,Data Science & Analytics,Self-Paced,Critical,0.9806,23,2.58,38.1,2,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0065,Backend Python,Self-Paced,Critical,0.9806,15,2.84,48.8,9,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0719,Backend Python,Self-Paced,Critical,0.9805,25,0.2,8.7,2,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0122,Backend Python,Self-Paced,Critical,0.9797,19,3.1,45.8,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0752,Full-Stack Web (MERN),Mentor-Led,Critical,0.9794,20,2.23,39.0,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0885,Data Science & Analytics,Self-Paced,Critical,0.9791,27,1.94,38.4,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0011,Full-Stack Web (MERN),Self-Paced,Critical,0.9789,21,1.97,24.1,10,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0020,Backend Python,Mentor-Led,Critical,0.9788,19,2.65,23.6,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1129,Backend Python,Self-Paced,Critical,0.9784,17,1.66,35.2,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0806,Data Science & Analytics,University-Partner,Critical,0.9772,18,3.03,42.5,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0446,Backend Python,Self-Paced,Critical,0.9759,20,2.93,54.8,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0157,Full-Stack Web (MERN),Self-Paced,Critical,0.9753,34,0.2,18.2,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0476,Full-Stack Web (MERN),University-Partner,Critical,0.9753,18,2.57,28.0,2,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0502,UI/UX Design,University-Partner,Critical,0.975,18,3.2,40.0,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0380,Backend Python,University-Partner,Critical,0.9744,24,1.32,6.0,2,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0739,Full-Stack Web (MERN),Mentor-Led,Critical,0.9744,17,3.2,53.9,9,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0527,UI/UX Design,Mentor-Led,Critical,0.9741,29,1.18,35.7,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0840,AI & Machine Learning,Self-Paced,Critical,0.9729,16,0.34,51.3,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0452,UI/UX Design,Mentor-Led,Critical,0.9728,15,2.73,52.7,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0997,Backend Python,Mentor-Led,Critical,0.9723,17,1.41,36.9,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0857,Backend Python,University-Partner,Critical,0.9722,17,2.47,49.5,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0119,Full-Stack Web (MERN),Self-Paced,Critical,0.972,20,3.17,44.7,4,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0027,AI & Machine Learning,Self-Paced,Critical,0.9717,24,3.56,33.3,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0091,Data Science & Analytics,Self-Paced,Critical,0.9701,16,1.05,26.8,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0653,Backend Python,Self-Paced,Critical,0.9701,16,3.0,48.6,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0175,Data Science & Analytics,University-Partner,Critical,0.9697,28,3.39,35.3,3,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0440,Backend Python,Self-Paced,Critical,0.969,23,0.55,16.3,2,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0329,Backend Python,Mentor-Led,Critical,0.9686,31,2.03,11.1,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0140,Data Science & Analytics,Mentor-Led,Critical,0.9675,28,1.23,61.0,5,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0988,Data Science & Analytics,Self-Paced,Critical,0.9672,20,3.48,48.5,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1052,Data Science & Analytics,Self-Paced,Critical,0.9668,24,2.76,46.8,9,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0269,Data Science & Analytics,Self-Paced,Critical,0.9666,23,1.99,35.8,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0232,Full-Stack Web (MERN),Self-Paced,Critical,0.9666,24,0.2,8.4,9,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1068,Backend Python,Self-Paced,Critical,0.9665,29,0.2,16.5,1,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-1023,UI/UX Design,Mentor-Led,Critical,0.9664,19,3.56,34.5,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0767,Data Science & Analytics,Self-Paced,Critical,0.9658,24,0.2,16.2,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0768,Data Science & Analytics,University-Partner,Critical,0.9647,17,2.1,43.9,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0068,Full-Stack Web (MERN),University-Partner,Critical,0.9646,29,1.5,12.2,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1091,Full-Stack Web (MERN),University-Partner,Critical,0.9641,21,2.43,30.3,2,Drop in 14-Day Login Momentum,Send personalized progress milestone nudge + weekly study schedule reminder
+LMS-1094,Full-Stack Web (MERN),Mentor-Led,Critical,0.9636,26,1.15,41.3,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0737,Data Science & Analytics,Self-Paced,Critical,0.9634,19,2.99,41.9,2,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0567,Flutter Mobile,University-Partner,Critical,0.9631,21,1.75,33.1,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0858,UI/UX Design,Self-Paced,Critical,0.9625,23,0.2,25.2,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0290,Data Science & Analytics,Self-Paced,Critical,0.9625,17,2.06,61.1,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0801,Backend Python,University-Partner,Critical,0.9624,22,1.37,21.7,2,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0861,Flutter Mobile,University-Partner,Critical,0.9609,22,2.06,23.3,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0864,AI & Machine Learning,Mentor-Led,Critical,0.9604,18,1.2,37.0,2,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0436,Data Science & Analytics,Mentor-Led,Critical,0.9601,18,2.89,35.9,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0551,AI & Machine Learning,Self-Paced,Critical,0.9601,27,1.89,37.3,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1006,Full-Stack Web (MERN),Self-Paced,Critical,0.9593,16,2.01,38.7,2,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0235,UI/UX Design,Mentor-Led,Critical,0.959,18,2.13,33.2,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1021,UI/UX Design,Mentor-Led,Critical,0.9585,24,2.69,40.3,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0264,Data Science & Analytics,Mentor-Led,Critical,0.9574,22,0.74,32.3,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0129,Data Science & Analytics,Mentor-Led,Critical,0.9562,17,3.11,29.3,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0680,Full-Stack Web (MERN),Self-Paced,Critical,0.9562,18,2.46,58.2,9,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0668,UI/UX Design,Mentor-Led,Critical,0.9559,18,1.81,44.8,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0726,Data Science & Analytics,Mentor-Led,Critical,0.9558,19,0.49,28.1,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0189,Flutter Mobile,University-Partner,Critical,0.9556,25,2.45,38.5,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0830,Full-Stack Web (MERN),Self-Paced,Critical,0.9552,41,2.58,38.8,3,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0024,UI/UX Design,Self-Paced,Critical,0.9552,18,2.89,41.2,4,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0923,Backend Python,Mentor-Led,Critical,0.9548,17,3.1,45.6,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0372,Full-Stack Web (MERN),Self-Paced,Critical,0.9547,16,2.01,57.8,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1139,Data Science & Analytics,Self-Paced,Critical,0.9542,18,3.84,50.9,9,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0177,Full-Stack Web (MERN),Self-Paced,Critical,0.9541,28,0.2,16.5,1,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0547,Full-Stack Web (MERN),Self-Paced,Critical,0.9519,17,2.78,34.2,3,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0874,Full-Stack Web (MERN),University-Partner,Critical,0.9515,31,2.69,54.0,4,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-1040,Data Science & Analytics,Self-Paced,Critical,0.9512,23,2.35,45.2,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0626,Full-Stack Web (MERN),Mentor-Led,Critical,0.9487,17,1.49,46.2,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0798,Data Science & Analytics,Mentor-Led,Critical,0.9487,16,1.83,40.5,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0968,Data Science & Analytics,Self-Paced,Critical,0.9485,26,3.03,22.8,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0854,UI/UX Design,University-Partner,Critical,0.9479,19,3.42,41.9,3,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0273,Data Science & Analytics,Mentor-Led,Critical,0.9475,17,1.92,30.0,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1082,UI/UX Design,Mentor-Led,Critical,0.9466,19,2.41,47.4,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0241,Flutter Mobile,Mentor-Led,Critical,0.9462,26,2.32,33.3,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0832,AI & Machine Learning,Self-Paced,Critical,0.9459,22,3.36,32.6,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0283,Full-Stack Web (MERN),Self-Paced,Critical,0.9429,20,1.77,42.4,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0624,AI & Machine Learning,Self-Paced,Critical,0.9427,21,1.41,34.0,3,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0566,Backend Python,Mentor-Led,Critical,0.9426,24,0.53,38.8,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0936,Data Science & Analytics,Self-Paced,Critical,0.9425,25,2.09,44.5,1,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0278,AI & Machine Learning,University-Partner,Critical,0.941,17,2.73,47.5,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0638,Backend Python,Self-Paced,Critical,0.9407,15,2.12,38.3,3,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0792,Full-Stack Web (MERN),Self-Paced,Critical,0.94,18,3.84,42.1,3,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0454,Data Science & Analytics,Mentor-Led,Critical,0.9398,16,1.76,51.1,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0013,Backend Python,Self-Paced,Critical,0.9393,21,2.2,48.6,3,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0769,Data Science & Analytics,Self-Paced,Critical,0.9383,24,3.65,37.0,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0951,AI & Machine Learning,Self-Paced,Critical,0.9365,24,1.85,65.7,2,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0147,Full-Stack Web (MERN),Self-Paced,Critical,0.9361,26,1.07,10.3,1,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0418,Flutter Mobile,Self-Paced,Critical,0.9349,16,2.24,44.6,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0750,Flutter Mobile,University-Partner,Critical,0.934,19,2.23,31.2,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0517,Full-Stack Web (MERN),Mentor-Led,Critical,0.933,23,3.04,15.8,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1134,Backend Python,Mentor-Led,Critical,0.933,21,2.68,36.2,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0079,AI & Machine Learning,University-Partner,Critical,0.9314,17,2.39,32.9,1,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-1153,Data Science & Analytics,Mentor-Led,Critical,0.931,17,2.54,62.4,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0230,Data Science & Analytics,Self-Paced,Critical,0.9309,16,2.01,44.6,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0236,Flutter Mobile,University-Partner,Critical,0.9307,16,0.68,33.6,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0515,Full-Stack Web (MERN),Mentor-Led,Critical,0.9303,17,1.95,26.2,1,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0848,Backend Python,Self-Paced,Critical,0.9302,16,2.02,34.2,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0404,Data Science & Analytics,University-Partner,Critical,0.9292,25,3.16,25.0,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0495,Flutter Mobile,Self-Paced,Critical,0.9283,21,3.05,30.8,3,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0280,Flutter Mobile,Self-Paced,Critical,0.9278,16,1.48,46.0,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0912,UI/UX Design,Self-Paced,Critical,0.9276,16,3.38,59.1,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0710,AI & Machine Learning,University-Partner,Critical,0.9247,15,2.87,49.9,2,Drop in 14-Day Login Momentum,Send personalized progress milestone nudge + weekly study schedule reminder
+LMS-1182,Data Science & Analytics,Mentor-Led,Critical,0.9246,19,3.36,49.7,2,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0496,AI & Machine Learning,Self-Paced,Critical,0.9238,23,0.81,21.3,1,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0804,AI & Machine Learning,Self-Paced,Critical,0.9237,24,3.6,22.9,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0510,Data Science & Analytics,Mentor-Led,Critical,0.9235,24,2.55,38.8,1,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0580,Full-Stack Web (MERN),Self-Paced,Critical,0.9227,25,0.24,9.5,1,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0875,Backend Python,Mentor-Led,Critical,0.9222,18,3.08,37.3,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0270,Data Science & Analytics,Mentor-Led,Critical,0.922,18,3.78,42.9,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0311,AI & Machine Learning,Mentor-Led,Critical,0.9212,17,3.01,58.0,2,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0883,UI/UX Design,Self-Paced,Critical,0.9212,23,2.88,52.4,2,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0340,UI/UX Design,Self-Paced,Critical,0.9209,22,2.1,20.1,0,Drop in 14-Day Login Momentum,Send personalized progress milestone nudge + weekly study schedule reminder
+LMS-0644,Full-Stack Web (MERN),University-Partner,Critical,0.9201,19,2.83,29.0,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0103,Full-Stack Web (MERN),Self-Paced,Critical,0.9199,19,3.17,31.6,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0399,AI & Machine Learning,University-Partner,Critical,0.9192,28,3.18,21.5,3,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0432,Flutter Mobile,University-Partner,Critical,0.9176,16,3.64,51.7,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0498,Backend Python,University-Partner,Critical,0.917,23,3.49,48.1,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0437,Data Science & Analytics,Mentor-Led,Critical,0.9168,29,3.1,51.3,4,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0690,AI & Machine Learning,Self-Paced,Critical,0.9165,16,3.7,55.0,3,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0445,Full-Stack Web (MERN),Mentor-Led,Critical,0.9147,16,2.25,57.8,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0223,Backend Python,Self-Paced,Critical,0.9145,16,1.4,46.7,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0033,Full-Stack Web (MERN),Mentor-Led,Critical,0.9137,22,2.81,49.3,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0349,AI & Machine Learning,Mentor-Led,Critical,0.9103,18,1.89,36.4,1,Drop in 14-Day Login Momentum,Send personalized progress milestone nudge + weekly study schedule reminder
+LMS-0654,Full-Stack Web (MERN),Self-Paced,Critical,0.9102,17,2.99,41.5,3,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-1172,Backend Python,Mentor-Led,Critical,0.9101,20,1.48,52.0,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0594,AI & Machine Learning,Self-Paced,Critical,0.9101,14,3.87,44.2,3,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0083,Flutter Mobile,Self-Paced,Critical,0.9094,17,0.37,53.1,1,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0142,AI & Machine Learning,University-Partner,Critical,0.9073,17,3.26,33.6,2,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-1080,Full-Stack Web (MERN),Self-Paced,Critical,0.9068,21,1.57,23.9,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0316,Full-Stack Web (MERN),Mentor-Led,Critical,0.9053,18,1.78,14.7,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0172,AI & Machine Learning,University-Partner,Critical,0.9049,20,3.24,61.8,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1007,UI/UX Design,Self-Paced,Critical,0.9039,20,2.23,56.6,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0110,UI/UX Design,University-Partner,Critical,0.9025,18,3.53,34.7,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0544,UI/UX Design,University-Partner,Critical,0.9013,15,3.52,52.7,3,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0738,Full-Stack Web (MERN),Self-Paced,Critical,0.9013,19,1.75,61.1,3,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0146,Full-Stack Web (MERN),Self-Paced,Critical,0.9012,15,3.62,53.5,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1028,Full-Stack Web (MERN),Mentor-Led,Critical,0.8994,17,1.78,46.2,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0279,UI/UX Design,Self-Paced,Critical,0.8993,17,3.2,21.7,1,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0197,AI & Machine Learning,Self-Paced,Critical,0.8987,29,2.74,29.4,0,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0785,UI/UX Design,Self-Paced,Critical,0.8967,17,2.7,48.6,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0154,AI & Machine Learning,Mentor-Led,Critical,0.896,22,2.23,33.9,3,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0829,UI/UX Design,Self-Paced,Critical,0.8945,18,3.23,64.1,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0321,UI/UX Design,Mentor-Led,Critical,0.8932,24,4.15,45.6,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0751,Full-Stack Web (MERN),University-Partner,Critical,0.8915,20,1.82,48.2,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0229,Backend Python,Self-Paced,Critical,0.8914,19,2.4,37.7,0,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0669,Full-Stack Web (MERN),Self-Paced,Critical,0.8913,18,3.66,50.4,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0209,Data Science & Analytics,University-Partner,Critical,0.8907,15,2.87,44.7,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0131,Data Science & Analytics,Self-Paced,Critical,0.8884,13,3.3,49.8,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0170,UI/UX Design,Mentor-Led,Critical,0.8878,18,2.8,41.1,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0520,Flutter Mobile,University-Partner,Critical,0.8865,14,3.58,34.3,2,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0754,AI & Machine Learning,University-Partner,Critical,0.884,14,1.53,70.8,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0045,Flutter Mobile,Mentor-Led,Critical,0.8834,13,2.68,42.8,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0267,Full-Stack Web (MERN),Self-Paced,Critical,0.883,19,3.37,49.3,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0763,Data Science & Analytics,Self-Paced,Critical,0.8829,18,2.56,47.1,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0007,Flutter Mobile,Self-Paced,Critical,0.8819,15,3.63,50.0,4,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0578,AI & Machine Learning,Self-Paced,Critical,0.8801,19,3.9,51.1,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1078,AI & Machine Learning,Mentor-Led,Critical,0.8798,14,3.16,55.1,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1138,Full-Stack Web (MERN),Mentor-Led,Critical,0.8746,17,2.75,48.2,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0306,AI & Machine Learning,Self-Paced,Critical,0.874,17,2.48,48.9,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0221,Full-Stack Web (MERN),Self-Paced,Critical,0.873,18,2.56,53.1,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0508,Flutter Mobile,Mentor-Led,Critical,0.8727,20,2.56,65.3,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1095,AI & Machine Learning,Mentor-Led,Critical,0.8727,25,1.1,28.9,0,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0395,Data Science & Analytics,University-Partner,Critical,0.8725,21,0.5,32.0,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0781,Full-Stack Web (MERN),University-Partner,Critical,0.8717,18,3.84,43.9,3,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-1056,Backend Python,Self-Paced,Critical,0.8716,16,3.25,45.9,3,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0130,AI & Machine Learning,Mentor-Led,Critical,0.8716,21,2.09,38.6,1,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0952,Full-Stack Web (MERN),Mentor-Led,Critical,0.8706,15,3.02,56.5,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1130,UI/UX Design,Self-Paced,Critical,0.8679,17,2.68,33.8,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0905,UI/UX Design,Self-Paced,Critical,0.8676,18,2.24,43.2,1,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0184,Full-Stack Web (MERN),University-Partner,Critical,0.8669,16,2.82,31.3,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0472,AI & Machine Learning,Self-Paced,Critical,0.8648,18,4.63,40.0,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0505,AI & Machine Learning,Self-Paced,Critical,0.8637,18,3.63,27.6,0,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0742,Data Science & Analytics,Self-Paced,Critical,0.8631,17,2.28,32.6,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0892,UI/UX Design,University-Partner,Critical,0.8604,18,2.53,38.6,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0759,Data Science & Analytics,University-Partner,Critical,0.8597,14,2.85,41.6,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0755,Backend Python,University-Partner,Critical,0.8562,28,2.44,37.9,3,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0820,Full-Stack Web (MERN),Mentor-Led,Critical,0.8556,16,1.55,45.6,2,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-1051,Backend Python,Self-Paced,Critical,0.8552,25,3.3,58.6,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0886,Full-Stack Web (MERN),Mentor-Led,Critical,0.8547,14,3.39,47.9,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0375,Data Science & Analytics,Mentor-Led,Critical,0.8546,17,2.31,37.4,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0975,Full-Stack Web (MERN),Mentor-Led,Critical,0.8523,22,3.53,53.4,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0376,Data Science & Analytics,Mentor-Led,Critical,0.8521,13,3.18,58.2,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0250,Full-Stack Web (MERN),Mentor-Led,Critical,0.8519,19,3.68,43.7,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1183,Data Science & Analytics,Mentor-Led,Critical,0.8513,21,0.66,51.4,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0351,Backend Python,Mentor-Led,Critical,0.8502,17,3.49,35.7,1,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0149,Full-Stack Web (MERN),Mentor-Led,Critical,0.8478,15,3.76,32.6,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0837,Flutter Mobile,University-Partner,Critical,0.8452,16,2.86,43.8,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0494,Full-Stack Web (MERN),Self-Paced,Critical,0.8446,16,3.14,52.2,4,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-1096,Full-Stack Web (MERN),Mentor-Led,Critical,0.8443,24,4.21,45.0,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1121,Backend Python,Mentor-Led,Critical,0.8436,26,3.1,64.5,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1066,UI/UX Design,Mentor-Led,Critical,0.8386,14,3.63,44.1,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0616,Backend Python,Self-Paced,Critical,0.8384,18,3.06,33.0,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0159,Backend Python,Self-Paced,Critical,0.8373,18,3.49,32.7,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0187,Full-Stack Web (MERN),Self-Paced,Critical,0.8371,17,3.36,59.8,3,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0451,Data Science & Analytics,Mentor-Led,Critical,0.8344,13,3.15,56.8,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0002,Full-Stack Web (MERN),Self-Paced,Critical,0.8308,19,1.76,50.3,1,Drop in 14-Day Login Momentum,Send personalized progress milestone nudge + weekly study schedule reminder
+LMS-0743,Flutter Mobile,Mentor-Led,Critical,0.8298,14,4.5,39.9,2,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0652,UI/UX Design,University-Partner,Critical,0.8283,20,4.08,59.8,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0393,AI & Machine Learning,University-Partner,Critical,0.8271,16,1.84,33.8,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0001,Flutter Mobile,Self-Paced,Critical,0.8251,24,3.01,68.7,3,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-1086,Flutter Mobile,Mentor-Led,Critical,0.8221,16,2.06,60.6,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-1058,Data Science & Analytics,University-Partner,Critical,0.8194,16,4.0,24.1,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0538,Data Science & Analytics,Mentor-Led,Critical,0.8128,20,2.43,33.5,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0062,AI & Machine Learning,Mentor-Led,Critical,0.8118,17,3.57,36.0,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0603,UI/UX Design,Mentor-Led,Critical,0.8114,16,2.78,73.8,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1013,AI & Machine Learning,University-Partner,Critical,0.8113,16,2.09,58.8,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1070,Full-Stack Web (MERN),University-Partner,Critical,0.8109,9,1.78,48.6,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0144,AI & Machine Learning,Self-Paced,Critical,0.8101,15,3.69,54.5,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0378,Full-Stack Web (MERN),University-Partner,Critical,0.8094,18,4.9,35.5,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1005,Backend Python,Mentor-Led,Critical,0.8068,17,3.09,35.6,1,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0681,Data Science & Analytics,Self-Paced,Critical,0.8058,13,3.18,48.1,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0029,Data Science & Analytics,University-Partner,Critical,0.804,16,3.44,42.6,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1190,Backend Python,Mentor-Led,Critical,0.8023,17,3.87,39.2,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0108,Full-Stack Web (MERN),Self-Paced,Critical,0.8021,15,1.86,85.1,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0563,Flutter Mobile,Mentor-Led,Critical,0.7984,18,3.44,45.1,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0034,Full-Stack Web (MERN),Self-Paced,Critical,0.7947,16,3.68,46.3,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0713,Flutter Mobile,University-Partner,Critical,0.7943,16,3.56,40.9,1,Drop in 14-Day Login Momentum,Send personalized progress milestone nudge + weekly study schedule reminder
+LMS-0596,Full-Stack Web (MERN),Mentor-Led,Critical,0.7935,18,3.42,59.0,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0493,Backend Python,Mentor-Led,Critical,0.7913,18,2.09,27.8,0,Drop in 14-Day Login Momentum,Send personalized progress milestone nudge + weekly study schedule reminder
+LMS-1049,Flutter Mobile,Mentor-Led,Critical,0.7901,20,3.25,48.4,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1104,Flutter Mobile,Self-Paced,Critical,0.7879,19,4.22,58.2,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0120,Backend Python,University-Partner,Critical,0.7869,19,3.21,57.3,3,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0233,UI/UX Design,Mentor-Led,Critical,0.7853,16,2.72,64.6,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0593,Full-Stack Web (MERN),Mentor-Led,Critical,0.7844,19,3.71,50.4,3,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0958,AI & Machine Learning,Mentor-Led,Critical,0.7844,13,3.71,42.5,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0679,Data Science & Analytics,Self-Paced,Critical,0.7836,18,3.9,39.8,3,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0222,AI & Machine Learning,Self-Paced,Critical,0.7796,18,4.39,53.7,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0416,Full-Stack Web (MERN),Mentor-Led,Critical,0.7789,16,1.88,47.2,1,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-0226,UI/UX Design,Mentor-Led,Critical,0.7788,16,2.69,59.8,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0145,AI & Machine Learning,University-Partner,Critical,0.7767,17,3.36,75.2,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1067,Full-Stack Web (MERN),Self-Paced,Critical,0.7737,21,2.58,66.2,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0435,Data Science & Analytics,University-Partner,Critical,0.7715,16,2.77,41.1,1,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-1164,Data Science & Analytics,University-Partner,Critical,0.771,19,3.09,43.5,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0238,Flutter Mobile,Self-Paced,Critical,0.7705,18,4.42,33.7,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0651,Full-Stack Web (MERN),Mentor-Led,Critical,0.7701,13,4.08,49.7,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0689,Flutter Mobile,University-Partner,Critical,0.7673,20,2.85,51.2,1,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-1039,AI & Machine Learning,Mentor-Led,Critical,0.767,22,4.21,42.4,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1111,Data Science & Analytics,University-Partner,Critical,0.7653,18,3.04,27.6,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0133,AI & Machine Learning,Self-Paced,Critical,0.7651,13,4.54,44.7,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1135,UI/UX Design,Self-Paced,Critical,0.7634,18,3.2,37.2,2,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0643,Data Science & Analytics,Mentor-Led,Critical,0.7612,14,2.02,59.4,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0410,UI/UX Design,Self-Paced,Critical,0.7595,18,3.44,22.3,1,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0058,AI & Machine Learning,University-Partner,Critical,0.7574,16,3.47,71.1,8,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0324,AI & Machine Learning,Self-Paced,Critical,0.7554,16,3.09,59.3,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0716,Data Science & Analytics,Mentor-Led,Critical,0.7546,23,2.52,66.6,3,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0132,UI/UX Design,Self-Paced,Critical,0.7526,16,4.65,52.5,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0006,UI/UX Design,Mentor-Led,Critical,0.7522,13,3.54,55.8,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0865,Data Science & Analytics,Self-Paced,Critical,0.7521,16,4.7,45.4,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0470,AI & Machine Learning,University-Partner,Critical,0.7501,12,2.49,40.1,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0314,Full-Stack Web (MERN),Self-Paced,High,0.7494,14,1.64,55.3,1,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0136,Data Science & Analytics,University-Partner,High,0.7452,17,2.72,55.8,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0732,Data Science & Analytics,Self-Paced,High,0.741,15,2.89,32.8,0,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-1015,Full-Stack Web (MERN),University-Partner,High,0.7352,17,4.13,39.3,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0753,Full-Stack Web (MERN),Self-Paced,High,0.7346,14,4.22,39.5,1,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0640,Flutter Mobile,Self-Paced,High,0.7339,22,3.69,38.1,3,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0358,Flutter Mobile,Self-Paced,High,0.7333,14,3.14,45.0,1,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0553,Data Science & Analytics,University-Partner,High,0.7331,16,3.43,68.9,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0387,Backend Python,Mentor-Led,High,0.7245,19,4.58,54.7,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0924,AI & Machine Learning,Mentor-Led,High,0.7233,15,3.32,60.9,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0938,Data Science & Analytics,Self-Paced,High,0.7189,14,2.45,67.1,2,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-1189,Data Science & Analytics,Self-Paced,High,0.7181,14,4.61,55.0,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0856,AI & Machine Learning,Self-Paced,High,0.7143,16,3.95,46.1,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0655,Flutter Mobile,University-Partner,High,0.7128,16,4.49,53.8,1,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0602,Flutter Mobile,Self-Paced,High,0.7117,13,3.97,58.0,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0163,Full-Stack Web (MERN),Self-Paced,High,0.7066,16,3.64,57.8,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0164,Data Science & Analytics,Mentor-Led,High,0.7063,19,5.21,44.2,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0942,Flutter Mobile,Self-Paced,High,0.7055,14,5.86,39.1,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0627,Flutter Mobile,Self-Paced,High,0.7048,12,2.6,63.1,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0533,Full-Stack Web (MERN),Self-Paced,High,0.6953,17,2.42,51.1,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0855,Data Science & Analytics,Mentor-Led,High,0.6931,15,4.02,35.6,1,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0971,Full-Stack Web (MERN),Mentor-Led,High,0.6886,16,3.86,70.2,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0259,Data Science & Analytics,University-Partner,High,0.6854,15,2.53,65.7,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0786,Full-Stack Web (MERN),University-Partner,High,0.6833,17,3.95,48.8,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1120,UI/UX Design,University-Partner,High,0.6804,21,3.76,53.2,1,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0471,Full-Stack Web (MERN),Mentor-Led,High,0.6792,16,3.45,54.5,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0635,Data Science & Analytics,Mentor-Led,High,0.679,13,3.03,33.1,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0900,AI & Machine Learning,Mentor-Led,High,0.6735,15,4.09,46.3,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0048,Full-Stack Web (MERN),Mentor-Led,High,0.6681,17,3.67,47.1,1,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0336,Backend Python,Self-Paced,High,0.6657,22,4.09,52.0,1,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0613,UI/UX Design,Self-Paced,High,0.6585,18,5.03,51.5,0,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0834,Backend Python,Self-Paced,High,0.6576,13,3.43,69.9,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0490,AI & Machine Learning,Mentor-Led,High,0.6523,16,2.46,50.1,2,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0055,Backend Python,Mentor-Led,High,0.6467,11,2.13,55.2,1,General Engagement Slowdown,Send tailored mentor check-in message with upcoming milestone checklist
+LMS-1026,Full-Stack Web (MERN),Mentor-Led,High,0.6456,15,2.54,43.6,1,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-1163,Flutter Mobile,Self-Paced,High,0.6431,14,3.16,76.4,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0788,Full-Stack Web (MERN),Self-Paced,High,0.6384,17,2.74,56.1,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0526,Full-Stack Web (MERN),Mentor-Led,High,0.6382,17,3.38,62.7,3,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0291,Flutter Mobile,Mentor-Led,High,0.6281,13,3.68,31.5,1,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0003,Flutter Mobile,University-Partner,High,0.625,12,4.49,42.5,1,Drop in 14-Day Login Momentum,Send personalized progress milestone nudge + weekly study schedule reminder
+LMS-0941,Full-Stack Web (MERN),University-Partner,High,0.6225,22,3.16,55.6,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-1014,UI/UX Design,Self-Paced,High,0.6153,15,2.87,59.4,1,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0973,Data Science & Analytics,Self-Paced,High,0.6148,11,2.71,58.4,2,Low Concept / Quiz Mastery,Unlock remedial recap playlist + invite to weekly live doubt-clearing clinic
+LMS-1029,Backend Python,Mentor-Led,High,0.6134,14,2.98,55.5,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0106,Backend Python,University-Partner,High,0.6131,16,3.95,41.2,1,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0335,Data Science & Analytics,Mentor-Led,High,0.6101,15,3.2,56.4,0,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0574,Flutter Mobile,University-Partner,High,0.6085,14,3.59,63.0,2,Drop in 14-Day Login Momentum,Send personalized progress milestone nudge + weekly study schedule reminder
+LMS-0049,Backend Python,University-Partner,High,0.6079,16,2.45,41.4,1,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0568,Data Science & Analytics,Mentor-Led,High,0.6069,12,3.17,64.6,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0575,Flutter Mobile,Self-Paced,High,0.601,14,4.06,63.2,7,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0600,Backend Python,Self-Paced,High,0.5951,17,4.74,62.8,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0622,AI & Machine Learning,Self-Paced,High,0.5941,14,3.92,60.3,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0898,Data Science & Analytics,Self-Paced,High,0.5921,17,4.94,57.5,3,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-1184,Data Science & Analytics,Mentor-Led,High,0.5915,23,2.59,64.1,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-1003,Data Science & Analytics,University-Partner,High,0.5906,13,3.39,44.5,1,Unresolved Support Friction,Escalate open LMS tickets to priority technical support within 12 hours
+LMS-0126,AI & Machine Learning,University-Partner,High,0.5858,16,3.23,55.2,1,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0584,Full-Stack Web (MERN),Mentor-Led,High,0.5852,17,4.8,71.1,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0182,UI/UX Design,Mentor-Led,High,0.5839,14,2.21,67.1,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0504,AI & Machine Learning,Self-Paced,High,0.5839,13,3.05,61.9,1,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0419,Data Science & Analytics,University-Partner,High,0.5813,12,3.66,56.3,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0464,Full-Stack Web (MERN),Mentor-Led,High,0.5805,16,3.96,48.4,5,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1100,Data Science & Analytics,Self-Paced,High,0.5796,14,3.25,42.3,1,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0916,UI/UX Design,University-Partner,High,0.5692,12,4.27,44.6,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0631,UI/UX Design,Self-Paced,High,0.5692,19,2.04,42.6,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0180,Flutter Mobile,Self-Paced,High,0.5688,17,3.66,56.5,2,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0800,Backend Python,Self-Paced,High,0.5653,17,3.57,42.1,2,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0615,Full-Stack Web (MERN),University-Partner,High,0.5611,14,2.83,50.4,0,Extended Inactivity (14+ Days),Trigger 1-on-1 mentor WhatsApp/call check-in + send 15-min quick-win re-entry task
+LMS-0735,Data Science & Analytics,Self-Paced,High,0.5602,14,4.18,58.5,3,Isolated Self-Paced Learner,Auto-enroll into peer Discord/Slack accountability pod + mentor office hours
+LMS-0692,UI/UX Design,Self-Paced,High,0.5582,16,3.48,39.1,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-1196,Data Science & Analytics,University-Partner,High,0.5575,13,1.49,67.5,3,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0959,AI & Machine Learning,Mentor-Led,High,0.557,13,4.51,71.4,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0492,Backend Python,University-Partner,High,0.555,12,5.09,46.7,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0449,Data Science & Analytics,University-Partner,High,0.5531,13,4.78,75.3,6,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing
+LMS-0612,Backend Python,Self-Paced,High,0.5506,8,4.57,49.7,4,Missed Assignment Backlog,Offer 48-hour micro-deadline extension + starter boilerplate & peer buddy pairing

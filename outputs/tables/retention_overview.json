@@ -1,0 +1,12 @@
+{
+  "total_learners": 1200,
+  "baseline_churners": 470,
+  "baseline_churn_rate_pct": 39.17,
+  "critical_learners": 392,
+  "high_risk_learners": 74,
+  "medium_risk_learners": 89,
+  "low_risk_learners": 645,
+  "expected_learners_saved": 173,
+  "projected_churn_rate_pct": 24.71,
+  "relative_churn_reduction_pct": 36.9
+}

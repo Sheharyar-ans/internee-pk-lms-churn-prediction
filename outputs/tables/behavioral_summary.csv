@@ -1,0 +1,13 @@
+metric,retained_avg,churned_avg,delta_vs_retained_pct
+Login Frequency (per week),5.07,2.44,-51.9
+Days Since Last Login,9.83,19.74,100.9
+14-Day Login Momentum (%),25.97,-11.46,-144.1
+Avg Session Duration (min),49.91,30.7,-38.5
+Course Completion (%),72.34,39.36,-45.6
+Video Watch Ratio,0.68,0.35,-48.3
+Assignments Missed,1.6,4.03,152.0
+Assignment Completion Rate,0.72,0.34,-52.8
+Quiz Avg Score (%),79.61,58.73,-26.2
+Mentor Interactions,4.28,2.06,-51.9
+Support Tickets Opened,0.79,1.71,117.3
+Composite Engagement Index,71.07,36.52,-48.6
